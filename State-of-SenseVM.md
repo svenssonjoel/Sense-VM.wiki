@@ -11,6 +11,7 @@
 * Run small programs with the current VM on STM32 etc (Dependent on point 4)
 * Intra VM container concurrency (possibly single threaded) 
    + Actors vs Channels vs ... How to choose?(Dependent on point 5)
+   + Highly likely that we have to support continuations in the VM to support this
 * Inter VM container concurrency (using a general HAL abstraction)
    + Coarse-grained IFC here
    + Concurrency model perhaps influence I/O as well as security
@@ -21,7 +22,7 @@
    + An established languages readily brings infrastructure
    + A new language allows exploring new syntax, with concurrency etc
 * Security infrastructure
-   + Coarse grained IFC; closely related to concurrency implementations
+   + Coarse-grained IFC; closely related to concurrency implementations
 
 **Research Aspects**
 
@@ -30,6 +31,7 @@
    + Can we add some lightweight techniques?
 * Security
    + Can we look at security policies and confirm if they leak or not?
+   + Are there coarser static IFC techniques?
 * Safety
    + Statically estimate memory usage for a language subset
    + Modify GC strategy to something more static like regions
