@@ -9,16 +9,16 @@
 **TODO**
 
 * Run small programs with the current VM on STM32 etc (Dependent on point 4)
-* Intra VM container concurrency (possibly single threaded) 
-   + Actors vs Channels vs ... How to choose?(Dependent on point 5)
+* Intra VM container concurrency (possibly single-threaded) 
+   + Actors vs Channels vs ... How to choose? (Dependent on point 5)
    + Highly likely that we have to support continuations in the VM to support this
 * Inter VM container concurrency (using a general HAL abstraction)
    + Coarse-grained IFC here
-   + Concurrency model perhaps influence I/O as well as security
+   + Concurrency model will perhaps influence I/O as well as security
 * Extend bytecode with I/O instructions (Sources of inspiration?)
    + Runtime IFC by a reference monitor to regulate I/O drivers usage; done at the level of each container
 * Source language
-   + Caml vs SML vs Hailstorm DSL..
+   + Caml vs SML vs Hailstorm DSL...
    + An established languages readily brings infrastructure
    + A new language allows exploring new syntax, with concurrency etc
 * Security infrastructure
