@@ -1,1 +1,39 @@
-Welcome to the Sense-VM wiki!
+**Currently implemented**
+
+* An extended Lambda Calculus IR
+* IR to bytecode assembler for the Categorical Abstract Machine (CAM)
+* Bytecode interpreter for CAM in C
+* Garbage collector (using Schorre Waite marking algorithm and Hughes Lazy sweep)
+* All calculations currently in a single parent context
+
+**TODO**
+
+* Intra VM container concurrency (possibly single threaded) 
+   + Actors vs Channels vs ... How to choose?
+* Inter VM container concurrency (using a general HAL abstraction)
+   + Coarse-grained IFC here
+   + Concurrency model perhaps influence I/O as well as security
+* Extend bytecode with I/O instructions (Sources of inspiration?)
+   + Runtime IFC by a reference monitor to regulate I/O drivers usage; done at the level of each container
+* Source language
+   + Caml vs SML vs Hailstorm DSL..
+   + An established languages readily brings infrastructure
+   + A new language allows exploring new syntax, with concurrency etc
+* Security infrastructure
+   + Coarse grained IFC; closely related to concurrency implementations
+
+**Research Aspects**
+
+* Verification
+   + Generate VM from specs + QuickCheck
+   + Can we add some lightweight techniques?
+* Security
+   + Can we look at security policies and confirm if they leak or not?
+* Safety
+   + Statically estimate memory usage for a language subset
+   + Modify GC strategy to something more static like regions
+   + Complicated by and dependent upon concurrency model
+* Compilation and Runtime
+   + Smarter strategies for reduced memory allocation, usage
+   + Efficient implementations of concurrency and distribution
+
