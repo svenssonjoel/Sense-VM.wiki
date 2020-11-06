@@ -10,7 +10,7 @@
 
 * Run small programs with the current VM on STM32 etc (Dependent on point 4)
 * Intra VM container concurrency (possibly single threaded) 
-   + Actors vs Channels vs ... How to choose?
+   + Actors vs Channels vs ... How to choose?(Dependent on point 5)
 * Inter VM container concurrency (using a general HAL abstraction)
    + Coarse-grained IFC here
    + Concurrency model perhaps influence I/O as well as security
