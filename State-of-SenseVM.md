@@ -23,6 +23,8 @@
    + A new language allows exploring new syntax, with concurrency etc
 * Security infrastructure
    + Coarse-grained IFC; closely related to concurrency implementations
+* Make the heap and the stack less memory hungry
+   + Research-y as well as Engineering efforts involved (See the last point of research aspects)
 
 **Research Aspects**
 
