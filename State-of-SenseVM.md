@@ -1,6 +1,6 @@
-**ARCHIVED**
+# ARCHIVED
 
-**The following information is quite old and no longer valid.**
+## The following information is old now and a lot has happened since in this repo since this was written.
 
 **Currently implemented**
 
