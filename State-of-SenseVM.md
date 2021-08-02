@@ -1,3 +1,7 @@
+**ARCHIVED**
+
+**The following information is quite old and no longer valid.**
+
 **Currently implemented**
 
 * An extended Lambda Calculus IR
