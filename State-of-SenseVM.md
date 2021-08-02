@@ -1,6 +1,6 @@
 # ARCHIVED
 
-## The following information is old now and a lot has happened since in this repo since this was written.
+## The following information is old now and a lot has happened in this repo since this was written.
 
 **Currently implemented**
 
@@ -23,11 +23,11 @@
    + Runtime IFC by a reference monitor to regulate I/O drivers usage; done at the level of each container
 * Source language
    + Caml vs SML vs Hailstorm DSL...
-   + An established languages readily brings infrastructure
+   + An established language readily brings infrastructure
    + A new language allows exploring new syntax, with concurrency etc
 * Security infrastructure
    + Coarse-grained IFC; closely related to concurrency implementations
-* Make the heap and the stack less memory hungry
+* Make the heap and the stackless memory hungry
    + Research-y as well as Engineering efforts involved (See the last point of research aspects)
 
 **Research Aspects**
